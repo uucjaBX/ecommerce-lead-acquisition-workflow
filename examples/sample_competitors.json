@@ -1,0 +1,4 @@
+[
+  {"account": "样例对标账号A", "platform": "飞瓜数据", "category": "食品饮料", "price_band": "30-60元", "top_content": "开箱测评+场景化烹饪", "views_30d": 1860000, "avg_engagement": 0.052},
+  {"account": "样例对标账号B", "platform": "抖音电商罗盘", "category": "食品饮料", "price_band": "60-100元", "top_content": "达人组合带货+限时机制", "views_30d": 924000, "avg_engagement": 0.039}
+]
