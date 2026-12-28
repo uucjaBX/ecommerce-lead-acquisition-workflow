@@ -1,0 +1,7 @@
+[
+  {"id": "D-1001", "name": "样例达人A", "platform": "蒲公英", "category": "家居日用", "fans": 182000, "engagement_rate": 0.048, "gmv_30d": 620000},
+  {"id": "D-1002", "name": "样例达人B", "platform": "飞瓜数据", "category": "食品饮料", "fans": 95000, "engagement_rate": 0.062, "gmv_30d": 410000},
+  {"id": "D-1003", "name": "样例达人C", "platform": "蒲公英", "category": "服饰穿搭", "fans": 430000, "engagement_rate": 0.021, "gmv_30d": 880000},
+  {"id": "D-1001", "name": "样例达人A", "platform": "蒲公英", "category": "家居日用", "fans": 182000, "engagement_rate": 0.048, "gmv_30d": 620000},
+  {"id": "D-1004", "name": "样例达人D", "platform": "抖音电商罗盘", "category": "食品饮料", "fans": 12000, "engagement_rate": 0.031, "gmv_30d": 35000}
+]
