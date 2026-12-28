@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {"name": "蒲公英达人库", "enabled": true, "note": "达人合作报价、粉丝与互动表现"},
+    {"name": "飞瓜数据", "enabled": true, "note": "达人带货榜、竞品内容表现"},
+    {"name": "抖音电商罗盘", "enabled": true, "note": "店铺经营与商品成交复盘"}
+  ],
+  "weights": {
+    "engagement_rate": 0.35,
+    "category_match": 0.30,
+    "gmv_30d": 0.20,
+    "fan_scale": 0.15
+  },
+  "thresholds": {
+    "priority_a_score": 75,
+    "min_fans": 10000
+  }
+}
