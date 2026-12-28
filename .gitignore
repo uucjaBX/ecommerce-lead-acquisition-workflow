@@ -6,3 +6,9 @@ __pycache__/
 *.log
 dist/
 build/
+
+# 运行产物
+leads.csv
+benchmark_accounts.csv
+lead_tracking.csv
+竞品监测简报.md
